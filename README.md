@@ -1,6 +1,6 @@
-# TECD — standalone research implementation and pandas tutorial
+# TECD — experiments and implementation
 
-This folder provides a reusable interface to the **original `tefs_local` implementation** supplied with the TECD experiments. The six Python files under `tefs_local/` are preserved byte-for-byte from the uploaded `tefs_local(9).zip`; no scoring formula, selection algorithm, or stopping rule has been modified. `tecd/api.py` is a convenience adapter for DataFrames, *not* a second scientific implementation.
+This folder provides a reusable interface to the **original implementation** supplied with the TECD experiments. 
 
 ## Quick start
 
@@ -37,7 +37,7 @@ print(all_targets.adjacency())  # rows = sources, columns = targets
 | GM | `selection_mode='mixed', prescreen='group'` | Group screening followed by atom-wise selection |
 | GHM | `selection_mode='mixed', prescreen='group_hier'` | Group + horizon + atom-wise selection |
 
-There is no separate HM combination in these uploaded source files; this release **does not invent one**. The main `tefs_local` routines also include a forward feature-selection direction, but the notebook uses backward discovery consistent with TECD.
+The main `tefs_local` routines also include a forward feature-selection direction, but the notebook uses backward discovery consistent with TECD.
 
 ## Input conventions and interpretation
 
