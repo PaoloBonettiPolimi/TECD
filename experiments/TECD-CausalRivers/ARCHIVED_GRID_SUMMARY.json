@@ -1,0 +1,189 @@
+{
+  "description": "Distinct settings found in original run_meta.json (not run outputs or selected best scores).",
+  "groups": {
+    "results_tefs/close_3": {
+      "archived_run_count": 577,
+      "pipelines": [
+        "group",
+        "group_hier",
+        "group_hier_mixed",
+        "group_mixed",
+        "hier",
+        "mixed"
+      ],
+      "max_lag_values": [
+        1,
+        3,
+        5
+      ],
+      "k_values": [
+        -1,
+        5,
+        10,
+        20
+      ],
+      "resolutions": [
+        "12h",
+        "1h",
+        "3h",
+        "6h"
+      ]
+    },
+    "results_tefs/close_5": {
+      "archived_run_count": 44,
+      "pipelines": [
+        "group",
+        "group_hier",
+        "group_hier_mixed",
+        "group_mixed",
+        "hier",
+        "mixed"
+      ],
+      "max_lag_values": [
+        3,
+        5
+      ],
+      "k_values": [
+        5,
+        10
+      ],
+      "resolutions": [
+        "12h",
+        "6h"
+      ]
+    },
+    "results_tefs/random_3": {
+      "archived_run_count": 32,
+      "pipelines": [
+        "group",
+        "group_hier",
+        "group_hier_mixed",
+        "group_mixed",
+        "hier",
+        "mixed"
+      ],
+      "max_lag_values": [
+        1,
+        3,
+        5
+      ],
+      "k_values": [
+        5,
+        10
+      ],
+      "resolutions": [
+        "12h",
+        "6h"
+      ]
+    },
+    "results_tefs/random_5": {
+      "archived_run_count": 7,
+      "pipelines": [
+        "group",
+        "group_hier",
+        "group_hier_mixed",
+        "group_mixed",
+        "hier",
+        "mixed"
+      ],
+      "max_lag_values": [
+        3
+      ],
+      "k_values": [
+        5
+      ],
+      "resolutions": [
+        "12h",
+        "6h"
+      ]
+    },
+    "results_tefs_flowconstraint/close_3": {
+      "archived_run_count": 48,
+      "pipelines": [
+        "group",
+        "group_hier",
+        "group_hier_mixed",
+        "group_mixed",
+        "hier",
+        "mixed"
+      ],
+      "max_lag_values": [
+        3,
+        5
+      ],
+      "k_values": [
+        5,
+        10
+      ],
+      "resolutions": [
+        "12h",
+        "6h"
+      ]
+    },
+    "results_tefs_flowconstraint/close_5": {
+      "archived_run_count": 18,
+      "pipelines": [
+        "group",
+        "group_hier",
+        "group_hier_mixed",
+        "group_mixed",
+        "hier",
+        "mixed"
+      ],
+      "max_lag_values": [
+        3,
+        5
+      ],
+      "k_values": [
+        5
+      ],
+      "resolutions": [
+        "12h",
+        "6h"
+      ]
+    },
+    "results_tefs_flowconstraint/random_3": {
+      "archived_run_count": 24,
+      "pipelines": [
+        "group",
+        "group_hier",
+        "group_hier_mixed",
+        "group_mixed",
+        "hier",
+        "mixed"
+      ],
+      "max_lag_values": [
+        3,
+        5
+      ],
+      "k_values": [
+        5
+      ],
+      "resolutions": [
+        "12h",
+        "6h"
+      ]
+    },
+    "results_tefs_flowconstraint/random_5": {
+      "archived_run_count": 12,
+      "pipelines": [
+        "group",
+        "group_hier",
+        "group_hier_mixed",
+        "group_mixed",
+        "hier",
+        "mixed"
+      ],
+      "max_lag_values": [
+        3
+      ],
+      "k_values": [
+        5
+      ],
+      "resolutions": [
+        "12h",
+        "6h"
+      ]
+    }
+  }
+}

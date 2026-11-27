@@ -1,0 +1,10 @@
+# Install on top of the original CausalRivers benchmark environment.
+# These are the direct dependencies of the included TECD runners and tefs_local.
+numpy
+pandas
+scipy
+scikit-learn
+omegaconf>=2.3
+matplotlib
+seaborn
+networkx

@@ -1,0 +1,16 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter and operating-system metadata
+.ipynb_checkpoints/
+.DS_Store
+__MACOSX/
+
+# Locally regenerated outputs (published reference results are kept below)
+results/reproduced/
+*.log

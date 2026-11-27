@@ -1,0 +1,11 @@
+# Tested source requires Python >= 3.10
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+xarray
+h5py
+h5netcdf
+matplotlib
+seaborn

@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+__MACOSX/
+._*
+
+# Downloaded benchmark data and generated scores
+data/*
+!data/README.md
+results/*
+!results/README.md
+outputs/
+submissions/
+_extracted_experiments/
+
+# Prior local experiment output directories
+simple_scores_*/
+causeme_*_outputs/
+results_selection_modes/
+leaderboards/
+varTests/
+Senza nome/
+
+# Temporary binaries / benchmark archives
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.zip
+*.bz2

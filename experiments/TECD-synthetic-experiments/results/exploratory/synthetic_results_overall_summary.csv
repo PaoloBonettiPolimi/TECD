@@ -1,0 +1,13 @@
+selection_rule,pipeline,selection_mode,prescreen,var_f1_mean,var_exact_mean,lag_f1_mean,lag_exact_mean,lag_jaccard_mean,lag_size_error_mean,runtime_mean
+early_stop,group,group,none,1.0,1.0,,,,,5.082758125
+early_stop,hier,hier,none,0.33333333333333337,0.0,0.10526315789473684,0.0,0.05555555555555555,34.0,16.284825333999997
+early_stop,hier_group,hier,group,1.0,1.0,0.8,0.0,0.6666666666666666,1.0,5.802473207999995
+early_stop,mixed,mixed,none,1.0,1.0,1.0,1.0,1.0,0.0,121.06579137499998
+early_stop,mixed_group,mixed,group,1.0,1.0,1.0,1.0,1.0,0.0,7.533212708000008
+early_stop,mixed_group_hier,mixed,group_hier,1.0,1.0,1.0,1.0,1.0,0.0,5.930936916999997
+oracle_n,group,group,none,1.0,1.0,,,,,5.201170167
+oracle_n,hier,hier,none,1.0,1.0,0.5,0.0,0.3333333333333333,0.0,34.414021459
+oracle_n,hier_group,hier,group,1.0,1.0,0.5,0.0,0.3333333333333333,0.0,5.948550624999996
+oracle_n,mixed,mixed,none,1.0,1.0,1.0,1.0,1.0,0.0,122.432370083
+oracle_n,mixed_group,mixed,group,1.0,1.0,1.0,1.0,1.0,0.0,7.624207542000022
+oracle_n,mixed_group_hier,mixed,group_hier,1.0,1.0,1.0,1.0,1.0,0.0,6.178773750000005

@@ -1,0 +1,3 @@
+# Optional: rerun PCMCI+ or create graph plots with --run-pcmciplus.
+-r requirements.txt
+tigramite

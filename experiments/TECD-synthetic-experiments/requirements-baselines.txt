@@ -1,0 +1,4 @@
+-r requirements.txt
+# Optional baseline implementations
+statsmodels
+tigramite

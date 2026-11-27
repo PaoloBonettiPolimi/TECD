@@ -1,0 +1,22 @@
+# Benchmark datasets and generated experiment results
+/data/*
+!/data/README.md
+/results/*
+!/results/README.md
+*.nc
+*.npy
+*.npz
+*.tar.gz
+*.zip
+# Python / local environment
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.DS_Store
+# Generated figures / scratch outside tracked scripts
+/figures/
+/audit_*/

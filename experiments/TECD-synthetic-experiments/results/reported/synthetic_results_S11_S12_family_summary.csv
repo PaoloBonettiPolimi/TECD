@@ -1,0 +1,13 @@
+selection_rule,family,truth_is_nonprefix,pipeline,selection_mode,prescreen,var_f1_mean,var_exact_mean,lag_f1_mean,lag_exact_mean,lag_jaccard_mean,lag_size_error_mean,runtime_mean
+early_stop,composite,1.0,group,group,none,0.6433333333333333,0.0,,,,,15.812757004199785
+early_stop,composite,1.0,hier,hier,none,0.3981562881562882,0.0,0.13299305582373605,0.0,0.07706837627320148,95.4,84.10332297499977
+early_stop,composite,1.0,hier_group,hier,group,0.6433333333333333,0.0,0.4432539682539683,0.0,0.30785714285714283,1.3,16.02697962920032
+early_stop,composite,1.0,mixed,mixed,none,0.5605079365079365,0.4,0.48652155668643154,0.4,0.45239607801853243,46.4,973.2194307293
+early_stop,composite,1.0,mixed_group,mixed,group,0.6433333333333333,0.0,0.64,0.0,0.48,-1.3,17.434393595899905
+early_stop,composite,1.0,mixed_group_hier,mixed,group_hier,0.6433333333333333,0.0,0.64,0.0,0.48,-1.3,16.439698266600224
+oracle_n,composite,1.0,group,group,none,0.5166666666666666,0.0,,,,,15.908796195800111
+oracle_n,composite,1.0,hier,hier,none,0.6066666666666667,0.0,0.3,0.0,0.2276190476190476,0.0,167.10919800010015
+oracle_n,composite,1.0,hier_group,hier,group,0.6366666666666666,0.0,0.3,0.0,0.22000000000000003,0.0,17.40463102919992
+oracle_n,composite,1.0,mixed,mixed,none,0.7166666666666666,0.4,0.775,0.4,0.6799999999999999,0.0,1035.4766473335003
+oracle_n,composite,1.0,mixed_group,mixed,group,0.53,0.0,0.575,0.0,0.4133333333333333,0.0,24.066512216600678
+oracle_n,composite,1.0,mixed_group_hier,mixed,group_hier,0.6266666666666667,0.0,0.3,0.0,0.22000000000000003,0.0,17.59094242069991

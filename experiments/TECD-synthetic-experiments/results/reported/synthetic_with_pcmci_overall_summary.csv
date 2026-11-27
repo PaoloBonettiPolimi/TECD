@@ -1,0 +1,2 @@
+selection_rule,pipeline,selection_mode,prescreen,var_f1_mean,var_exact_mean,lag_f1_mean,lag_exact_mean,lag_jaccard_mean,lag_size_error_mean,runtime_mean
+early_stop,pcmci_parcorr,pcmci,none,0.6155645743145742,0.016666666666666666,0.5494689180215496,0.016666666666666666,0.39765740387063914,3.7,47.309697595016665

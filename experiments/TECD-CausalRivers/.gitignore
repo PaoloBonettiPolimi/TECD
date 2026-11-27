@@ -1,0 +1,23 @@
+# Generated benchmark data and predictions
+/data/*
+!/data/README.md
+/results/*
+!/results/README.md
+*.p
+*.pkl
+*.pickle
+*.npz
+*.npy
+*.csv
+*.zip
+*.log
+*.out
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+__MACOSX/
+.hydra/
+outputs/
+.venv/
+venv/

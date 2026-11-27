@@ -1,0 +1,7 @@
+# Core synthetic TECD experiments and bundled TEFS implementation
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn

@@ -1,0 +1,7 @@
+# Runtime dependencies imported by the archived scripts (not an exact historic lockfile).
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
